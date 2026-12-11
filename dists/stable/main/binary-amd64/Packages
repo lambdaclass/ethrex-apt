@@ -207,6 +207,19 @@ Priority: optional
 Description: Ethrex — Ethereum execution client (ethrex)
 
 Package: ethrex
+Version: 34.0.0
+Architecture: amd64
+Maintainer: LambdaClass <ethrex+infra@lambdaclass.com>
+Filename: pool/main/e/ethrex/ethrex_34.0.0_amd64.deb
+Size: 29948340
+MD5sum: 35b4a26f6ec57752acf2e247f118c1ee
+SHA1: 485798ea3714ed58e516522a355d9342ebc22f3c
+SHA256: ef435ad4cbc1ef95fb5bfd364fc92c971269a96e701d82682efadc1caeb6fd29
+Section: utils
+Priority: optional
+Description: Ethrex — Ethereum execution client (ethrex)
+
+Package: ethrex
 Version: 4.0.0
 Architecture: amd64
 Maintainer: LambdaClass <ethrex+infra@lambdaclass.com>
@@ -475,6 +488,19 @@ Size: 18402316
 MD5sum: 27055f625cdd9536c2dc98588b3b0a32
 SHA1: 951b9f165e6e324dc8c8abdad269009a59551a03
 SHA256: 639f798435a8986bacdc3e37566c7500233f9c6e552b5616f58aba831194661c
+Section: utils
+Priority: optional
+Description: Ethrex — Ethereum execution client (ethrex-gpu)
+
+Package: ethrex-gpu
+Version: 34.0.0
+Architecture: amd64
+Maintainer: LambdaClass <ethrex+infra@lambdaclass.com>
+Filename: pool/main/e/ethrex/ethrex-gpu_34.0.0_amd64.deb
+Size: 19198944
+MD5sum: 294ddbef638aafeff62e6597fbf79ebd
+SHA1: 76ff89a6ef8843125a3904667bf9daa253718fc9
+SHA256: b71ad4434c4d212a0e7438253af0273b66f159f0144b367f87122940204dd16e
 Section: utils
 Priority: optional
 Description: Ethrex — Ethereum execution client (ethrex-gpu)
